@@ -1,11 +1,11 @@
 # Let Audio (LA-9000 PRO)
 
-[![Linux](https://img.shields.io/badge/platform-Linux-blue?style=for-the-badge&logo=linux)
+![Linux](https://img.shields.io/badge/platform-Linux-blue?style=for-the-badge&logo=linux)
 [![Rust](https://img.shields.io/badge/rust-1.80%2B-orange.svg)](https://www.rust-lang.org/)
 [![egui](https://img.shields.io/badge/egui-0.32-blue.svg)](https://github.com/emilk/egui)
 [![Rodio](https://img.shields.io/badge/audio-rodio%20%2F%20symphonia-green.svg)](https://github.com/RustAudio/rodio)
 [![AppImage](https://img.shields.io/badge/appimage-%3C6.5MB-purple.svg)](https://appimage.org/)
-[![License](https://img.shields.io/badge/license-GPL--3.0-green?style=for-the-badge)
+![License](https://img.shields.io/badge/license-GPL--3.0-green?style=for-the-badge)
 
 • Strategic Recommendation: Frames Lubuntu as the primary native development environment for guaranteed stability.
 • Technical Breakdown: Bullet points highlighting the streamlined configuration, low resource footprint, and its ability to revive older hardware with zero lag.
